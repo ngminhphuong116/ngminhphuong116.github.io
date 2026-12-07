@@ -60,10 +60,11 @@ h2 em,h1 em{font-style:normal;background:linear-gradient(100deg,var(--copper),va
 /* ---------- Loader ---------- */
 .loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;transition:clip-path 1s var(--ease-io)}
 .loader.done{clip-path:inset(0 0 100% 0)}
-.loader svg{width:74px;height:86px;color:var(--copper)}
+.loader>div{display:flex;flex-direction:column;align-items:center}
+.loader svg{width:74px;height:86px;color:var(--copper);margin-inline:auto}
 .loader .s1{stroke-dasharray:90;stroke-dashoffset:90;animation:draw 1s var(--ease) forwards}
 .loader .s2{opacity:0;transform:scale(.6);transform-origin:12px 14px;animation:pop .5s var(--ease) .75s forwards}
-.loader b{display:block;margin-top:18px;text-align:center;font:700 15px/1 var(--display);font-stretch:118%;letter-spacing:.32em;color:#cfe0e4;opacity:0;animation:fade .6s ease .6s forwards}
+.loader b{display:block;margin-top:18px;text-align:center;padding-left:.32em;font:700 15px/1 var(--display);font-stretch:118%;letter-spacing:.32em;color:#cfe0e4;opacity:0;animation:fade .6s ease .6s forwards}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes pop{to{opacity:1;transform:none}}@keyframes fade{to{opacity:1}}
 
 /* ---------- Progress + nav ---------- */
